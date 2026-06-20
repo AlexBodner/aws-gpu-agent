@@ -1,0 +1,18 @@
+{
+  "name": "alexbodner-aws-gpu-agent",
+  "owner": {
+    "name": "Alex Bodner"
+  },
+  "description": "Tools for driving AWS EC2 GPUs from Claude Code.",
+  "plugins": [
+    {
+      "name": "aws-gpu-agent",
+      "source": "./",
+      "description": "Launch AWS EC2 GPU instances and run AI workloads on them over SSH.",
+      "version": "0.1.0",
+      "homepage": "https://github.com/AlexBodner/aws-gpu-agent",
+      "license": "MIT",
+      "keywords": ["gpu", "aws", "ec2", "llm", "machine-learning", "cuda"]
+    }
+  ]
+}

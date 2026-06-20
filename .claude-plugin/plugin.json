@@ -1,0 +1,12 @@
+{
+  "name": "aws-gpu-agent",
+  "description": "Launch AWS EC2 GPU instances and run AI workloads on them over SSH, straight from Claude Code.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Alex Bodner"
+  },
+  "homepage": "https://github.com/AlexBodner/aws-gpu-agent",
+  "repository": "https://github.com/AlexBodner/aws-gpu-agent",
+  "license": "MIT",
+  "keywords": ["gpu", "aws", "ec2", "llm", "machine-learning", "cuda", "ssh"]
+}
